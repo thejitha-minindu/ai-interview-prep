@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
+import { ThemeProvider } from "@/components/theme-provider";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -31,17 +32,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="en" className="h-full" suppressHydrationWarning>
       <body
         className={`${inter.className} flex min-h-full flex-col bg-background text-foreground antialiased`}
       >
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <footer className="border-t border-border/40 py-6 text-center text-sm text-muted-foreground">
-          <div className="container max-w-7xl">
-            &copy; {new Date().getFullYear()} InterviewAI Platform. All rights reserved.
-          </div>
-        </footer>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <footer className="border-t border-border/40 py-6 text-center text-sm text-muted-foreground">
+            <div className="container max-w-7xl">
+              &copy; {new Date().getFullYear()} InterviewAI Platform. All rights reserved.
+            </div>
+          </footer>
+        </ThemeProvider>
       </body>
     </html>
   );

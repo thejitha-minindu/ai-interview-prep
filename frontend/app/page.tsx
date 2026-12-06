@@ -30,7 +30,7 @@ export default function HomePage() {
 
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
             Master Your Next Interview with{" "}
-            <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400 bg-clip-text text-transparent">
               Real-Time AI
             </span>
           </h1>
@@ -96,7 +96,7 @@ export default function HomePage() {
             {/* Feature 1 */}
             <Card className="transition-all hover:shadow-md">
               <CardHeader>
-                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-500/10 text-blue-600">
+                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400">
                   <Bot className="h-6 w-6" />
                 </div>
                 <CardTitle className="text-xl font-semibold">Interactive Mock Interviews</CardTitle>
@@ -111,7 +111,7 @@ export default function HomePage() {
             {/* Feature 2 */}
             <Card className="transition-all hover:shadow-md">
               <CardHeader>
-                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600">
+                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
                   <FileCheck className="h-6 w-6" />
                 </div>
                 <CardTitle className="text-xl font-semibold">AI Resume Analyzer</CardTitle>
@@ -126,7 +126,7 @@ export default function HomePage() {
             {/* Feature 3 */}
             <Card className="transition-all hover:shadow-md">
               <CardHeader>
-                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-600">
+                <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <LineChart className="h-6 w-6" />
                 </div>
                 <CardTitle className="text-xl font-semibold">Detailed Performance Analytics</CardTitle>
