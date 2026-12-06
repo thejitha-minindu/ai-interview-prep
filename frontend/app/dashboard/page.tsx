@@ -53,7 +53,7 @@ export default function DashboardPage() {
             <TrendingUp className="h-4 w-4 text-green-500" />
           </div>
           <div className="mt-3 text-2xl font-bold">84%</div>
-          <p className="mt-1 text-xs text-green-600 font-medium">Top 15% of candidates</p>
+          <p className="mt-1 text-xs text-green-600 dark:text-green-400 font-medium">Top 15% of candidates</p>
         </div>
 
         <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
@@ -80,7 +80,7 @@ export default function DashboardPage() {
         {/* Mock Interview Launch Card */}
         <div className="flex flex-col justify-between rounded-xl border border-border bg-card p-6 shadow-sm">
           <div>
-            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/10 text-blue-600 mb-4">
+            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400 mb-4">
               <Bot className="h-5 w-5" />
             </div>
             <h2 className="text-xl font-semibold">Start AI Mock Interview</h2>
@@ -100,7 +100,7 @@ export default function DashboardPage() {
         {/* Resume Analyzer Upload Card */}
         <div className="flex flex-col justify-between rounded-xl border border-border bg-card p-6 shadow-sm">
           <div>
-            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 mb-4">
+            <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 mb-4">
               <UploadCloud className="h-5 w-5" />
             </div>
             <h2 className="text-xl font-semibold">Analyze & Score Resume</h2>
@@ -131,7 +131,7 @@ export default function DashboardPage() {
               <p className="font-medium text-sm">Fullstack React & Python System Design</p>
               <p className="text-xs text-muted-foreground">Completed Yesterday • 35 mins</p>
             </div>
-            <span className="rounded-full bg-green-500/10 px-2.5 py-1 text-xs font-semibold text-green-600">
+            <span className="rounded-full bg-green-500/10 px-2.5 py-1 text-xs font-semibold text-green-600 dark:text-green-400">
               88/100
             </span>
           </div>
@@ -141,7 +141,7 @@ export default function DashboardPage() {
               <p className="font-medium text-sm">Behavioral: Conflict Resolution & Leadership</p>
               <p className="text-xs text-muted-foreground">Completed 3 days ago • 20 mins</p>
             </div>
-            <span className="rounded-full bg-blue-500/10 px-2.5 py-1 text-xs font-semibold text-blue-600">
+            <span className="rounded-full bg-blue-500/10 px-2.5 py-1 text-xs font-semibold text-blue-600 dark:text-blue-400">
               82/100
             </span>
           </div>

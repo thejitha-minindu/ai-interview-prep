@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Sparkles, Bot, FileText, LayoutDashboard } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 /**
  * Navbar Component
@@ -14,7 +15,7 @@ export const Navbar: React.FC = () => {
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm">
             <Sparkles className="h-5 w-5" />
           </div>
-          <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400 bg-clip-text text-transparent">
             InterviewAI
           </span>
         </Link>
@@ -44,6 +45,7 @@ export const Navbar: React.FC = () => {
         </nav>
 
         <div className="flex items-center gap-3">
+          <ThemeToggle />
           <Button asChild>
             <Link href="/dashboard">Get Started</Link>
           </Button>
